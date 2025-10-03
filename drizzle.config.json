@@ -1,0 +1,8 @@
+{
+  "schema": "./shared/schema.ts",
+  "out": "./drizzle",
+  "dialect": "postgresql",
+  "dbCredentials": {
+    "url": "postgresql://morosmar_prepare_user:RBkt278OST3f8@localhost:5432/morosmar_prepare_fit"
+  }
+}
